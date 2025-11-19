@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 34
+names: ['bicycle', 'bridge', 'building', 'bus', 'car', 'caravan', 'dynamic', 'ego vehicle', 'fence', 'ground', 'guard rail', 'motorcycle', 'out of roi', 'parking', 'person', 'pole', 'polegroup', 'rail track', 'rectification border', 'rider', 'ridergroup', 'road', 'sidewalk', 'sky', 'static', 'terrain', 'traffic light', 'traffic sign', 'trailer', 'train', 'truck', 'tunnel', 'vegetation', 'wall']
+
+roboflow:
+  workspace: ludten
+  project: cityscapes-zz0ur-s0acu
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/ludten/cityscapes-zz0ur-s0acu/dataset/1
